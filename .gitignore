@@ -1,0 +1,9 @@
+results/
+__pycache__/
+.env
+result-*.json
+sites.json
+codes.json
+status.json
+sources.json
+reviews.json

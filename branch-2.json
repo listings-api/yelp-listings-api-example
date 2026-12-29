@@ -1,0 +1,18 @@
+{
+  "input": {
+    "storeId": "PET-02",
+    "name": "Cedar Pets Demo",
+    "street": "200 Example Cedar Way",
+    "city": "Portland",
+    "stateIso": "OR",
+    "postalCode": "97209",
+    "countryIso": "US",
+    "phone": "5035550102",
+    "bizUrl": "https://cedar-pets.example/cedar",
+    "subCategoryId": 335,
+    "enabledSiteIds": [
+      2
+    ],
+    "description": "Cedar Pets on Example Cedar Way is a neighborhood pet store in Portland. Our team helps local pet owners choose food, toys and walking gear for dogs and cats. Customers can shop in store or pick up orders at the front desk."
+  }
+}

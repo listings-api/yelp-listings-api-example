@@ -1,0 +1,18 @@
+{
+  "input": {
+    "storeId": "PET-03",
+    "name": "Cedar Pets Demo",
+    "street": "300 Example Lake Way",
+    "city": "Portland",
+    "stateIso": "OR",
+    "postalCode": "97214",
+    "countryIso": "US",
+    "phone": "5035550103",
+    "bizUrl": "https://cedar-pets.example/lake",
+    "subCategoryId": 335,
+    "enabledSiteIds": [
+      2
+    ],
+    "description": "Cedar Pets on Example Lake Way is a neighborhood pet store in Portland. Our team helps local pet owners choose food, toys and walking gear for dogs and cats. Customers can shop in store or pick up orders at the front desk."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "input": {
+    "storeId": "PET-01",
+    "name": "Cedar Pets Demo",
+    "street": "100 Example Orchard Way",
+    "city": "Portland",
+    "stateIso": "OR",
+    "postalCode": "97205",
+    "countryIso": "US",
+    "phone": "5035550101",
+    "bizUrl": "https://cedar-pets.example/orchard",
+    "subCategoryId": 335,
+    "enabledSiteIds": [
+      2
+    ],
+    "description": "Cedar Pets on Example Orchard Way is a neighborhood pet store in Portland. Our team helps local pet owners choose food, toys and walking gear for dogs and cats. Customers can shop in store or pick up orders at the front desk."
+  }
+}
