@@ -6,7 +6,7 @@ The scripts follow the code in the video, with stricter checks added so they are
 
 Listings API is a third-party service, not Yelp's own API.
 
-- **Video:** https://www.youtube.com/watch?v=PENDING_YOUTUBE_ID
+- **Video:** https://www.youtube.com/watch?v=EWJ5EoNaFvc
 - **Write-up:** https://www.listingsapi.com/blog/yelp-listings-api
 - **API reference:** [List plan sites](https://listingsapi.com/docs/api/plan-sites-list) · [Locations by store codes](https://listingsapi.com/docs/api/locations-by-store-codes) · [Create a location](https://listingsapi.com/docs/api/locations-create) · [Premium listings](https://listingsapi.com/docs/api/listings-premium-list) · [List reviews](https://listingsapi.com/docs/api/interactions-list)
 
